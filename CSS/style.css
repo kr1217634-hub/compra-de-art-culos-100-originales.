@@ -1,0 +1,283 @@
+body {
+    font-family: arial, sans-serif;
+  background-image: url(https://img.freepik.com/fotos-premium/fondo-blanco-color-blanco-abstracto-fondo-imagen-blanca_994023-322461.jpg?w=2000);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;  
+  color: rgb(178, 45, 45);
+    margin: 0;
+}
+
+header {
+    background-color: rgb(255, 255, 255);
+    color: rgb(178, 45, 45);
+    padding: 15px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+nav {
+    background-color: rgb(178, 45, 45);
+    padding: 10px 0;
+    text-align: center;
+}
+
+nav ul {
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 1.1em;
+}
+
+nav ul li a:hover {
+    color: aliceblue;
+    text-decoration: underline;
+    font-size: 1.2em;
+}
+
+main {
+    padding: 20px;
+    text-align: center;
+}
+
+main h2 {
+    color: rgb(178, 45, 45);
+    font-size: 2em;
+    margin-top: 0;
+}
+
+main p {
+    font-size: 1.2em;
+}
+
+footer {
+    background-color: rgb(178, 45, 45);
+    color: aliceblue;
+    text-align: center;
+    padding: 4px 0;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+.tabla-reviews {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.tabla-reviews th {
+    background-color: rgb(178, 45, 45);
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+.tabla-reviews td {
+    padding: 15px;
+    border-bottom: 1px solid rgb(178, 45, 45);
+    vertical-align: middle;
+}
+
+.tabla-reviews tr:nth-child(even) {
+    background-color: aliceblue;
+}
+
+.tabla-reviews img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 5px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.btn-leer {
+    background-color: rgb(178, 45, 45);
+    color: white;
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.btn-leer:hover {
+    background-color: rgb(161, 79, 79);
+}
+.Video-container {
+    background-color: white;
+    border: 2px solid rgb(178, 45, 45);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 600px;
+    text-align: center;
+}
+
+.Video-container h3 {
+    color: rgb(178, 45, 45);
+    font-size: 1.4em;
+}
+
+.Video-container p {
+    color: rgb(178, 45, 45);
+    font-size: 1em;
+}
+
+.Video-container iframe {
+    border-radius: 8px;
+    margin-top: 10px;
+}
+.formulario {
+    background-color: white;
+    border: 2px solid rgb(178, 45, 45);
+    border-radius: 10px;
+    padding: 30px;
+    margin: 20px auto;
+    max-width: 500px;
+    text-align: center;
+}
+
+.formulario label {
+    color: rgb(178, 45, 45);
+    font-size: 1.1em;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.formulario input[type="text"],
+.formulario input[type="email"],
+.formulario textarea,
+.formulario select,
+.formulario input[type="file"] {
+    width: 100%;
+    border: 1px solid rgb(178, 45, 45);
+    border-radius: 5px;
+    padding: 8px;
+    margin-bottom: 15px;
+    font-size: 1em;
+    box-sizing: border-box;
+}
+
+.formulario textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+.formulario input[type="submit"] {
+    background-color: green;
+    color: white;
+    padding: 12px 0;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+.formulario input[type="submit"]:hover {
+    background-color: darkgreen;
+}
+
+.formulario input[type="submit"] {
+    background-color: rgb(178, 45, 45);
+    color: white;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+.formulario input[type="submit"]:hover {
+    background-color: rgb(130, 30, 30);
+}
+.contenedor {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px; /* Separacion entre las columnas*/
+}
+.columna {
+    flex: 1; /* Hacer que cada columna ocupe el mismo espacio*/
+}
+iframe{
+    width: 100%;
+    height: 300px;
+    border: 0;
+}
+.boton-flotante {
+    position: fixed;
+    width: 50px;
+    height: 50px;
+    bottom: 70px;
+    right: 20px;
+    border-radius: 50%;
+    box-shadow: 1px 1px 1px #ccc;
+    z-index: 100;
+    overflow: hidden;
+}
+
+.boton-flotante img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+}
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.card-container {
+    background-color: white;
+    border: 2px solid rgb(178, 45, 45);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+.card-container h2 {
+    color: rgb(178, 45, 45);
+    margin-top: 0;
+    font-size: 1.3em;
+}
+
+.card-container ul {
+    list-style: none;
+    padding: 0;
+    color: rgb(178, 45, 45);
+}
+
+.btn-comprar {
+    display: inline-block;
+    background-color: green;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.btn-comprar:hover {
+    background-color: darkgreen;
+}
